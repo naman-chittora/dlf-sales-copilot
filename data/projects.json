@@ -1,0 +1,3084 @@
+{
+  "checked": "2026-12-16",
+  "currency": "INR crore",
+  "directory": "https://www.dlf.in/listing.php",
+  "projects": [
+    {
+      "id": "p0",
+      "name": "The Westpark",
+      "city": "Mumbai",
+      "source": {
+        "value": "The Westpark",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "website": "https://thewestpark.dlf.in/",
+      "depth": "overview",
+      "location": {
+        "value": "Andheri West",
+        "url": "https://thewestpark.dlf.in/",
+        "label": "DLF or RERA"
+      },
+      "form": {
+        "value": "High Rise Apartments",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "size": {
+        "value": "3, 4 BHK",
+        "url": "https://thewestpark.dlf.in/",
+        "label": "DLF or RERA"
+      },
+      "status": {
+        "value": "Under construction",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "soldOut": false,
+      "booking": null,
+      "history": [],
+      "resale": [
+        {
+          "value": 6.5,
+          "url": "https://housing.com/in/buy/resale/page/21423402-3-bhk-apartment-in-andheri-west-for-rs-65000000",
+          "label": "Listing site",
+          "observed": "2026-12",
+          "bhk": 3,
+          "description": "Phase 1 sample"
+        }
+      ],
+      "facts": {
+        "Directory": {
+          "value": "Only 4 BHK shown in directory",
+          "url": "https://www.dlf.in/listing.php",
+          "label": "DLF or RERA"
+        },
+        "Registration": null,
+        "RERA date": null,
+        "DLF possession": null,
+        "Payment": null,
+        "Amenities": null,
+        "School": null,
+        "Cyber Hub": null,
+        "IGI T3": null,
+        "Airport claim": null
+      },
+      "photos": [
+        {
+          "value": "Directory image · may be illustrative",
+          "url": "https://www.dlf.in/images/projects/37.jpg",
+          "label": "DLF or RERA"
+        }
+      ],
+      "pitch": {
+        "value": "Double glazing and generous windows in Andheri West.",
+        "url": "https://thewestpark.dlf.in/",
+        "label": "Pitch idea"
+      },
+      "check": {
+        "value": "Match the tower and phase before discussing sizes.",
+        "url": "https://thewestpark.dlf.in/",
+        "label": "Pitch idea"
+      },
+      "beds": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "p1",
+      "name": "The Dahlias",
+      "city": "Gurugram",
+      "source": {
+        "value": "The Dahlias",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "website": "https://www.dlf.in/homes/superluxury/thedahlias/",
+      "depth": "overview",
+      "location": {
+        "value": "Sector 54",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "form": {
+        "value": "Ultra-Luxurious Apartments",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "size": {
+        "value": "4 BHK sample",
+        "url": "https://housing.com/in/buy/resale/page/17191395-4-bhk-apartment-in-sector-54-for-rs-900000000-v2",
+        "label": "Listing site"
+      },
+      "status": {
+        "value": "Under construction",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "soldOut": false,
+      "booking": null,
+      "history": [],
+      "resale": [
+        {
+          "value": 90,
+          "url": "https://housing.com/in/buy/resale/page/17191395-4-bhk-apartment-in-sector-54-for-rs-900000000-v2",
+          "label": "Listing site",
+          "observed": "2026-12",
+          "bhk": 4,
+          "description": "Sample ask"
+        }
+      ],
+      "facts": {
+        "Registration": null,
+        "RERA date": null,
+        "DLF possession": null,
+        "Payment": null,
+        "Amenities": null,
+        "School": null,
+        "Cyber Hub": null,
+        "IGI T3": null,
+        "Airport claim": null
+      },
+      "photos": [
+        {
+          "value": "Directory image · may be illustrative",
+          "url": "https://www.dlf.in/images/projects/38.jpg",
+          "label": "DLF or RERA"
+        }
+      ],
+      "pitch": {
+        "value": "Sector 54 high-rise alternative for a large-home search.",
+        "url": "https://www.dlf.in/homes/superluxury/thedahlias/",
+        "label": "Pitch idea"
+      },
+      "check": {
+        "value": "Ask for the latest registered plans and unit sheet.",
+        "url": "https://www.dlf.in/homes/superluxury/thedahlias/",
+        "label": "Pitch idea"
+      },
+      "beds": [
+        4
+      ]
+    },
+    {
+      "id": "p2",
+      "name": "Regal Gardens",
+      "city": "Gurugram",
+      "source": {
+        "value": "Regal Gardens",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "website": "https://regalgardens.dlf.in/",
+      "depth": "overview",
+      "location": {
+        "value": "Sector 90",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "form": {
+        "value": "High Rise Apartments",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "size": {
+        "value": "3 BHK, 4 BHK",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "status": {
+        "value": "Ready to move",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "soldOut": false,
+      "booking": null,
+      "history": [
+        {
+          "value": 1.6,
+          "url": "https://www.dlf.in/edm/Oasis-March.pdf#page=2",
+          "label": "DLF or RERA",
+          "observed": "2026-12",
+          "bhk": 4,
+          "description": "Oasis archive · from"
+        }
+      ],
+      "resale": [
+        {
+          "value": 1.98,
+          "url": "https://housing.com/in/buy/resale/page/20509520-3-bhk-apartment-in-sector-91-for-rs-19800000",
+          "label": "Listing site",
+          "observed": "2026-12",
+          "bhk": 3,
+          "description": "Listing says Sector 91. DLF says 90. Confirm building."
+        }
+      ],
+      "facts": {
+        "Category page": {
+          "value": "Sold out on the Premium page. Confirm the specific release.",
+          "url": "https://www.dlf.in/homes/premium/",
+          "label": "DLF or RERA"
+        },
+        "Registration": null,
+        "RERA date": null,
+        "DLF possession": null,
+        "Payment": null,
+        "Amenities": null,
+        "School": null,
+        "Cyber Hub": null,
+        "IGI T3": null,
+        "Airport claim": null
+      },
+      "photos": [
+        {
+          "value": "Directory image · may be illustrative",
+          "url": "https://www.dlf.in/images/projects/10.jpg",
+          "label": "DLF or RERA"
+        }
+      ],
+      "pitch": {
+        "value": "A sunken clubhouse and landscaped setting in New Gurugram.",
+        "url": "https://regalgardens.dlf.in/",
+        "label": "Pitch idea"
+      },
+      "check": {
+        "value": "Reconcile the sector in the listing with the title papers.",
+        "url": "https://regalgardens.dlf.in/",
+        "label": "Pitch idea"
+      },
+      "beds": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "p3",
+      "name": "DLF Riverside",
+      "city": "Kochi",
+      "source": {
+        "value": "DLF Riverside",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "website": "https://www.dlf.in/homes/premium/riverside/",
+      "depth": "overview",
+      "location": {
+        "value": "Vytilla",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "form": {
+        "value": "High Rise Apartments",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "size": {
+        "value": "2 / 3 / 4 BHK up to 194.539 / 330.549 / 556.5821 m²",
+        "url": "https://www.dlf.in/homes/premium/riverside/",
+        "label": "DLF or RERA"
+      },
+      "status": {
+        "value": "Ready to move",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "soldOut": false,
+      "booking": null,
+      "history": [],
+      "resale": [],
+      "facts": {
+        "Registration": null,
+        "RERA date": null,
+        "DLF possession": null,
+        "Payment": null,
+        "Amenities": null,
+        "School": null,
+        "Cyber Hub": null,
+        "IGI T3": null,
+        "Airport claim": null
+      },
+      "photos": [
+        {
+          "value": "Directory image · may be illustrative",
+          "url": "https://www.dlf.in/images/projects/15.jpg",
+          "label": "DLF or RERA"
+        }
+      ],
+      "pitch": {
+        "value": "Waterfront living with duplex options in Kochi.",
+        "url": "https://www.dlf.in/premium",
+        "label": "Pitch idea"
+      },
+      "check": {
+        "value": "Verify the river view and carpet area of the specific unit.",
+        "url": "https://www.dlf.in/premium",
+        "label": "Pitch idea"
+      },
+      "beds": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "p4",
+      "name": "The Camellias",
+      "city": "Gurugram",
+      "source": {
+        "value": "The Camellias",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "website": "https://thecamellias.dlf.in/",
+      "depth": "overview",
+      "location": {
+        "value": "Sector 42",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "form": {
+        "value": "High Rise Apartments",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "size": {
+        "value": "5 BHK sample",
+        "url": "https://housing.com/in/buy/resale/page/19951784-5-bhk-apartment-in-sector-42-for-rs-1250000000",
+        "label": "Listing site"
+      },
+      "status": {
+        "value": "Ready to move",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "soldOut": false,
+      "booking": null,
+      "history": [],
+      "resale": [
+        {
+          "value": 125,
+          "url": "https://housing.com/in/buy/resale/page/19951784-5-bhk-apartment-in-sector-42-for-rs-1250000000",
+          "label": "Listing site",
+          "observed": "2026-12",
+          "bhk": 5,
+          "description": "Sample ask"
+        }
+      ],
+      "facts": {
+        "Registration": null,
+        "RERA date": null,
+        "DLF possession": null,
+        "Payment": null,
+        "Amenities": null,
+        "School": null,
+        "Cyber Hub": null,
+        "IGI T3": null,
+        "Airport claim": null
+      },
+      "photos": [
+        {
+          "value": "Directory image · may be illustrative",
+          "url": "https://www.dlf.in/images/projects/21.jpg",
+          "label": "DLF or RERA"
+        }
+      ],
+      "pitch": {
+        "value": "Golf Links setting and personalised services.",
+        "url": "https://www.dlf.in/super-luxury",
+        "label": "Pitch idea"
+      },
+      "check": {
+        "value": "Check membership charges and the exact view.",
+        "url": "https://www.dlf.in/super-luxury",
+        "label": "Pitch idea"
+      },
+      "beds": [
+        5
+      ]
+    },
+    {
+      "id": "p5",
+      "name": "DLF5 Golf Links",
+      "city": "Gurugram",
+      "source": {
+        "value": "DLF5 Golf Links",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "website": "https://golflinks.dlf.in/",
+      "depth": "overview",
+      "location": {
+        "value": "SECTOR 42",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "form": {
+        "value": "High Rise Apartments",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "size": null,
+      "status": {
+        "value": "Ready to move",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "soldOut": false,
+      "booking": null,
+      "history": [],
+      "resale": [],
+      "facts": {
+        "Registration": null,
+        "RERA date": null,
+        "DLF possession": null,
+        "Payment": null,
+        "Amenities": null,
+        "School": null,
+        "Cyber Hub": null,
+        "IGI T3": null,
+        "Airport claim": null
+      },
+      "photos": [
+        {
+          "value": "Directory image · may be illustrative",
+          "url": "https://www.dlf.in/images/projects/28.jpg",
+          "label": "DLF or RERA"
+        }
+      ],
+      "pitch": {
+        "value": "Landscaped grounds shared by a group of residential communities.",
+        "url": "https://golflinks.dlf.in/",
+        "label": "Pitch idea"
+      },
+      "check": {
+        "value": "Identify the community before quoting a home.",
+        "url": "https://golflinks.dlf.in/",
+        "label": "Pitch idea"
+      },
+      "beds": []
+    },
+    {
+      "id": "p6",
+      "name": "One Midtown",
+      "city": "Delhi",
+      "source": {
+        "value": "One Midtown",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "website": "https://www.dlf.in/homes/luxury/onemidtown/",
+      "depth": "overview",
+      "location": {
+        "value": "Moti Nagar",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "form": {
+        "value": "High Rise Apartments",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "size": {
+        "value": "2 BHK,3 BHK, 4 BHK",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "status": {
+        "value": "Ready to move",
+        "url": "https://www.dlf.in/homes/luxury/onemidtown/",
+        "label": "DLF or RERA"
+      },
+      "soldOut": false,
+      "booking": null,
+      "history": [
+        {
+          "value": 9.99,
+          "url": "https://www.dlf.in/pdf/High5-Jan-Feb-2025-20-280225.pdf#page=51",
+          "label": "DLF or RERA",
+          "observed": "2026-12",
+          "bhk": 4,
+          "description": "Jan–Feb 2025 · from"
+        }
+      ],
+      "resale": [
+        {
+          "value": 6.75,
+          "url": "https://housing.com/in/buy/resale/page/21563876-3-bhk-apartment-in-karampura-for-rs-67500000",
+          "label": "Listing site",
+          "observed": "2026-12",
+          "bhk": 3,
+          "description": "Listing uses Karampura. DLF uses Moti Nagar."
+        }
+      ],
+      "facts": {
+        "Category page": {
+          "value": "Luxury page still says under construction. The project FAQ reports residents moving in.",
+          "url": "https://www.dlf.in/homes/luxury/",
+          "label": "DLF or RERA"
+        },
+        "Registration": {
+          "value": "DLRERA2021P0007",
+          "url": "https://www.dlf.in/homes/luxury/onemidtown/",
+          "label": "DLF or RERA"
+        },
+        "RERA date": null,
+        "DLF possession": null,
+        "Payment": null,
+        "Amenities": null,
+        "School": null,
+        "Cyber Hub": null,
+        "IGI T3": null,
+        "Airport claim": null
+      },
+      "photos": [
+        {
+          "value": "Directory image · may be illustrative",
+          "url": "https://www.dlf.in/images/projects/17.jpg",
+          "label": "DLF or RERA"
+        }
+      ],
+      "pitch": {
+        "value": "Clubhouse and a pedestrian-friendly site close to retail.",
+        "url": "https://www.dlf.in/homes/luxury/onemidtown/",
+        "label": "Pitch idea"
+      },
+      "check": {
+        "value": "Check tower handover and which facilities are operational.",
+        "url": "https://www.dlf.in/homes/luxury/onemidtown/",
+        "label": "Pitch idea"
+      },
+      "beds": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "p7",
+      "name": "DLF City Phase I & III",
+      "city": "Gurugram",
+      "source": {
+        "value": "Independent Floors at DLF City Phase I and III",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "website": "https://dlfcityphase-1-3-floors.dlf.in/",
+      "depth": "overview",
+      "location": {
+        "value": "Phase I & III",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "form": {
+        "value": "Low Rise Floors",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "size": {
+        "value": "4 BHK",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "status": {
+        "value": "Ready to move",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "soldOut": false,
+      "booking": null,
+      "history": [
+        {
+          "value": 4.5,
+          "url": "https://www.dlf.in/edm/DLF_Dec_Jan23.pdf#page=13",
+          "label": "DLF or RERA",
+          "observed": "2026-12",
+          "bhk": 4,
+          "description": "Dec–Jan 2023 edition · from"
+        }
+      ],
+      "resale": [],
+      "facts": {
+        "Category page": {
+          "value": "Under construction on the Premium page. Confirm the specific release.",
+          "url": "https://www.dlf.in/homes/premium/",
+          "label": "DLF or RERA"
+        },
+        "Office": {
+          "value": "Cyber City · 3 km",
+          "url": "https://dlfcityphase-1-3-floors.dlf.in/",
+          "label": "DLF or RERA"
+        },
+        "Registration": null,
+        "RERA date": null,
+        "DLF possession": null,
+        "Payment": null,
+        "Amenities": null,
+        "School": null,
+        "Cyber Hub": null,
+        "IGI T3": null,
+        "Airport claim": null
+      },
+      "photos": [
+        {
+          "value": "Directory image · may be illustrative",
+          "url": "https://www.dlf.in/images/projects/22.jpg",
+          "label": "DLF or RERA"
+        }
+      ],
+      "pitch": {
+        "value": "Low-rise privacy with access to Cyber City and MG Road metro.",
+        "url": "https://dlfcityphase-1-3-floors.dlf.in/",
+        "label": "Pitch idea"
+      },
+      "check": {
+        "value": "Ask which phase and street the family prefers.",
+        "url": "https://dlfcityphase-1-3-floors.dlf.in/",
+        "label": "Pitch idea"
+      },
+      "beds": [
+        4
+      ]
+    },
+    {
+      "id": "p8",
+      "name": "DLF City Phase II",
+      "city": "Gurugram",
+      "source": {
+        "value": "Independent Floors at DLF City Phase II",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "website": "https://dlfcityphase2-floors.dlf.in/",
+      "depth": "profile",
+      "location": {
+        "value": "Phase II",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "form": {
+        "value": "Low Rise Floors",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "size": {
+        "value": "3 BHK, 4 BHK",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "status": {
+        "value": "Ready to move",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "soldOut": false,
+      "booking": null,
+      "history": [
+        {
+          "value": 3.89,
+          "url": "https://www.dlf.in/edm/DLF-Aug-Sept-2021.pdf#page=7",
+          "label": "DLF or RERA",
+          "observed": "2026-12",
+          "bhk": 4,
+          "description": "Aug–Sep 2021 · from"
+        }
+      ],
+      "resale": [],
+      "facts": {
+        "Category page": {
+          "value": "Under construction on the Premium page. Confirm the specific release.",
+          "url": "https://www.dlf.in/homes/premium/",
+          "label": "DLF or RERA"
+        },
+        "Office": {
+          "value": "Cyber City · 2.1 km",
+          "url": "https://dlfcityphase2-floors.dlf.in/",
+          "label": "DLF or RERA"
+        },
+        "School": {
+          "value": "American Montessori Public School · 0.5 km",
+          "url": "https://dlfcityphase2-floors.dlf.in/",
+          "label": "DLF or RERA"
+        },
+        "Registration": {
+          "value": "GGM/461/193/2021/29",
+          "url": "https://dlfcityphase2-floors.dlf.in/",
+          "label": "DLF or RERA"
+        },
+        "RERA date": {
+          "value": "30 Jun 2024 · original certificate end / declared completion",
+          "url": "https://haryanarera.gov.in/view_project/view_certificate/OTE1#page=1",
+          "label": "DLF or RERA"
+        },
+        "DLF possession": {
+          "value": "Ready tab in directory. Premium category still says under construction.",
+          "url": "https://www.dlf.in/listing.php",
+          "label": "DLF or RERA"
+        },
+        "Amenities": {
+          "value": "Covered stilt parking and a lift. Club charges are separate.",
+          "url": "https://dlfcityphase2-floors.dlf.in/",
+          "label": "DLF or RERA"
+        },
+        "Carpet area": {
+          "value": "125.98–165.09 m² across the filing. Confirm the unit and layout.",
+          "url": "https://haryanarera.gov.in/view_project/project_preview_open/1625",
+          "label": "DLF or RERA"
+        },
+        "Plot examples": {
+          "value": "249, 264, 321 and 336 m² plots. These are plot sizes, separate from carpet area.",
+          "url": "https://dlfcityphase2-floors.dlf.in/images/Floor%20Plans.pdf",
+          "label": "DLF or RERA"
+        },
+        "Cyber Hub": {
+          "value": "10 min · 4.1 km",
+          "url": "https://router.project-osrm.org/route/v1/driving/77.0868628,28.4876479;77.0887,28.4949?overview=false",
+          "label": "Own estimate",
+          "seconds": 575.8,
+          "meters": 4138.9,
+          "origin": "https://dlfcityphase2-floors.dlf.in/",
+          "end": "https://mapcarta.com/W1449268449",
+          "note": "Phase II post office proxy · OSRM car, no traffic · 16 Dec 2026",
+          "snapMeters": [
+            5.455813236,
+            79.40614702
+          ]
+        },
+        "IGI T3": {
+          "value": "21 min · 13.4 km",
+          "url": "https://router.project-osrm.org/route/v1/driving/77.0868628,28.4876479;77.08417,28.55485?overview=false",
+          "label": "Own estimate",
+          "seconds": 1233.1,
+          "meters": 13394.5,
+          "origin": "https://dlfcityphase2-floors.dlf.in/",
+          "end": "https://mapcarta.com/W51419058",
+          "note": "Phase II post office proxy · OSRM car, no traffic · 16 Dec 2026",
+          "snapMeters": [
+            5.455813236,
+            96.10176191
+          ]
+        },
+        "Payment": null,
+        "Airport claim": null
+      },
+      "photos": [
+        {
+          "value": "Directory image · may be illustrative",
+          "url": "https://www.dlf.in/images/projects/1.jpg",
+          "label": "DLF or RERA"
+        },
+        {
+          "value": "DLF floor plans",
+          "url": "https://dlfcityphase2-floors.dlf.in/images/Floor%20Plans.pdf",
+          "label": "DLF or RERA"
+        }
+      ],
+      "pitch": {
+        "value": "Covered parking and a short school run make this worth checking first.",
+        "url": "https://dlfcityphase2-floors.dlf.in/",
+        "label": "Pitch idea"
+      },
+      "check": {
+        "value": "Confirm the exact plot, occupancy certificate and price sheet. Check club fees separately.",
+        "url": "https://dlfcityphase2-floors.dlf.in/",
+        "label": "Pitch idea"
+      },
+      "beds": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "p9",
+      "name": "Parc Estate",
+      "city": "Chennai",
+      "source": {
+        "value": "Parc Estate",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "website": "https://www.dlf.in/parcestate/",
+      "depth": "overview",
+      "location": {
+        "value": "Siruseri",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "form": {
+        "value": "Plots",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "size": {
+        "value": "Plots · 600–2,400 sq ft",
+        "url": "https://www.dlf.in/parcestate/",
+        "label": "DLF or RERA"
+      },
+      "status": {
+        "value": "Ready to move",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "soldOut": false,
+      "booking": null,
+      "history": [],
+      "resale": [
+        {
+          "value": 0.71,
+          "url": "https://housing.com/in/buy/resale/page/17011217-residential-plot-in-siruseri-for-rs-7100000-v2",
+          "label": "Listing site",
+          "observed": "2026-12",
+          "bhk": null,
+          "description": "Plot ask"
+        }
+      ],
+      "facts": {
+        "Category page": {
+          "value": "Under construction on the Premium page. Confirm the specific release.",
+          "url": "https://www.dlf.in/homes/premium/",
+          "label": "DLF or RERA"
+        },
+        "Registration": null,
+        "RERA date": null,
+        "DLF possession": null,
+        "Payment": null,
+        "Amenities": null,
+        "School": null,
+        "Cyber Hub": null,
+        "IGI T3": null,
+        "Airport claim": null
+      },
+      "photos": [
+        {
+          "value": "Directory image · may be illustrative",
+          "url": "https://www.dlf.in/images/projects/6.jpg",
+          "label": "DLF or RERA"
+        }
+      ],
+      "pitch": {
+        "value": "A choice of plot sizes near SIPCOT off OMR.",
+        "url": "https://www.dlf.in/parcestate/",
+        "label": "Pitch idea"
+      },
+      "check": {
+        "value": "Check approved use and infrastructure at the plot boundary.",
+        "url": "https://www.dlf.in/parcestate/",
+        "label": "Pitch idea"
+      },
+      "beds": []
+    },
+    {
+      "id": "p10",
+      "name": "The Ultima",
+      "city": "Gurugram",
+      "source": {
+        "value": "The Ultima",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "website": "https://theultima.dlf.in/",
+      "depth": "profile",
+      "location": {
+        "value": "Sector 81",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "form": {
+        "value": "High Rise Apartments",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "size": {
+        "value": "3 BHK, 4 BHK",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "status": {
+        "value": "Ready to move",
+        "url": "https://www.dlf.in/premium",
+        "label": "DLF or RERA"
+      },
+      "soldOut": true,
+      "booking": null,
+      "history": [
+        {
+          "value": 2.3,
+          "url": "https://www.dlf.in/edm/Oasis-March.pdf#page=2",
+          "label": "DLF or RERA",
+          "observed": "2026-12",
+          "bhk": 4,
+          "description": "Oasis archive · from"
+        }
+      ],
+      "resale": [
+        {
+          "value": [
+            3.7,
+            3.8
+          ],
+          "url": "https://housing.com/in/buy/gurgaon/sector-81-gid/projects/dlf-the-ultima-pid/3bhk-fid/",
+          "label": "Listing site",
+          "observed": "2026-12",
+          "bhk": 3,
+          "description": "Selected asks only",
+          "size": "2,000–2,106 sq ft built-up"
+        }
+      ],
+      "facts": {
+        "DLF possession": {
+          "value": "Listed as ready to move. Developer inventory marked sold out.",
+          "url": "https://www.dlf.in/premium",
+          "label": "DLF or RERA"
+        },
+        "Registration": {
+          "value": "Phase II · GGM/358/90/2019/52",
+          "url": "https://www.haryanarera.gov.in/view_project/searchprojectDetail/458",
+          "label": "DLF or RERA"
+        },
+        "RERA date": {
+          "value": "Phase II · 15 Aug 2019 revised to 30 Nov 2020 in the filing",
+          "url": "https://haryanarera.gov.in/view_project/project_preview_open/458",
+          "label": "DLF or RERA"
+        },
+        "Amenities": {
+          "value": "Pool, cycling track, gym, tennis and badminton courts",
+          "url": "https://theultima.dlf.in/",
+          "label": "DLF or RERA"
+        },
+        "Office": {
+          "value": "Cyber City · 23.5 km by DLF’s reference point",
+          "url": "https://theultima.dlf.in/",
+          "label": "DLF or RERA"
+        },
+        "Airport claim": {
+          "value": "Airport · 23.6 km, terminal unspecified",
+          "url": "https://theultima.dlf.in/",
+          "label": "DLF or RERA"
+        },
+        "School": {
+          "value": "St. Xavier’s High School · 1.4 km",
+          "url": "https://housing.com/in/buy/projects/page/328297-dlf-the-ultima-by-dlf-in-sector-81",
+          "label": "Listing site"
+        },
+        "Nearby": {
+          "value": "DLF Corporate Greens · 7.8 km. Hyatt Regency · 4.2 km.",
+          "url": "https://theultima.dlf.in/",
+          "label": "DLF or RERA"
+        },
+        "Payment": {
+          "value": "Phase I archive only. ₹12.5 lakh plus service tax to apply, 95% within 45 days less adjustments, 5% plus extras at possession. Construction-linked option also shown.",
+          "url": "https://theultima.dlf.in/pdf/UltimaPh-1%28ABA%29.pdf#page=40",
+          "label": "DLF or RERA"
+        },
+        "Example sizes": {
+          "value": "2,000–2,106 sq ft built-up · 3 BHK listings",
+          "url": "https://housing.com/in/buy/gurgaon/sector-81-gid/projects/dlf-the-ultima-pid/3bhk-fid/",
+          "label": "Listing site"
+        },
+        "Cyber Hub": {
+          "value": "32 min · 24.9 km",
+          "url": "https://router.project-osrm.org/route/v1/driving/76.9540576,28.3894835;77.0887,28.4949?overview=false",
+          "label": "Own estimate",
+          "seconds": 1922.5,
+          "meters": 24905,
+          "origin": "https://theultima.dlf.in/",
+          "end": "https://mapcarta.com/W1449268449",
+          "note": "DLF map centre · OSRM car, no traffic · 16 Dec 2026",
+          "snapMeters": [
+            2.392318155,
+            79.40614702
+          ]
+        },
+        "IGI T3": {
+          "value": "34 min · 34.1 km",
+          "url": "https://router.project-osrm.org/route/v1/driving/76.9540576,28.3894835;77.08417,28.55485?overview=false",
+          "label": "Own estimate",
+          "seconds": 2068.2,
+          "meters": 34137.7,
+          "origin": "https://theultima.dlf.in/",
+          "end": "https://mapcarta.com/W51419058",
+          "note": "DLF map centre · OSRM car, no traffic · 16 Dec 2026",
+          "snapMeters": [
+            2.392318155,
+            96.10176191
+          ]
+        }
+      },
+      "photos": [
+        {
+          "value": "Directory image · may be illustrative",
+          "url": "https://www.dlf.in/images/projects/8.jpg",
+          "label": "DLF or RERA"
+        },
+        {
+          "value": "DLF project banner",
+          "url": "https://theultima.dlf.in/images/Banner2.jpg",
+          "label": "DLF or RERA"
+        }
+      ],
+      "pitch": {
+        "value": "A family can use the cycle track and pool without leaving the grounds.",
+        "url": "https://theultima.dlf.in/",
+        "label": "Pitch idea"
+      },
+      "check": {
+        "value": "Test the office drive at rush hour. Check resale dues and the phase on the deed.",
+        "url": "https://theultima.dlf.in/",
+        "label": "Pitch idea"
+      },
+      "beds": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "p11",
+      "name": "The Skycourt",
+      "city": "Gurugram",
+      "source": {
+        "value": "The Skycourt",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "website": "https://theskycourtproject.dlf.in/",
+      "depth": "profile",
+      "location": {
+        "value": "Sector 86",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "form": {
+        "value": "High Rise Apartments",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "size": {
+        "value": "3 BHK",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "status": {
+        "value": "Ready to move",
+        "url": "https://www.dlf.in/premium",
+        "label": "DLF or RERA"
+      },
+      "soldOut": true,
+      "booking": null,
+      "history": [
+        {
+          "value": 1.47,
+          "url": "https://www.dlf.in/edm/Oasis-March.pdf#page=2",
+          "label": "DLF or RERA",
+          "observed": "2026-12",
+          "bhk": 3,
+          "description": "Oasis archive · from"
+        },
+        {
+          "value": 1.5,
+          "url": "https://www.dlf.in/pdf/DLF-June-July-2021-17-July-Low-res-Double-Spread.pdf#page=33",
+          "label": "DLF or RERA",
+          "observed": "2026-12",
+          "bhk": 3,
+          "description": "Jun–Jul 2021 · from"
+        }
+      ],
+      "resale": [
+        {
+          "value": [
+            2.2,
+            2.5
+          ],
+          "url": "https://housing.com/in/buy/gurgaon/sector-86-gid/projects/dlf-the-skycourt-pid/3bhk-fid/",
+          "label": "Listing site",
+          "observed": "2026-12",
+          "bhk": 3,
+          "description": "Selected asks only",
+          "size": "1,860–1,930 sq ft built-up"
+        }
+      ],
+      "facts": {
+        "DLF possession": {
+          "value": "Listed as ready to move. Developer inventory marked sold out.",
+          "url": "https://www.dlf.in/premium",
+          "label": "DLF or RERA"
+        },
+        "Amenities": {
+          "value": "Private skydecks, SkyClub and landscaped water features",
+          "url": "https://theskycourtproject.dlf.in/",
+          "label": "DLF or RERA"
+        },
+        "Airport claim": {
+          "value": "IGI Airport · 35 min, terminal and traffic unspecified",
+          "url": "https://theskycourtproject.dlf.in/",
+          "label": "DLF or RERA"
+        },
+        "Nearby": {
+          "value": "Dwarka Expressway · 3 min. IMT Manesar · 9 min. DLF marketing times.",
+          "url": "https://theskycourtproject.dlf.in/",
+          "label": "DLF or RERA"
+        },
+        "School": {
+          "value": "St. Xavier’s High School appears in the neighbourhood listing. Check the campus and bus route.",
+          "url": "https://housing.com/in/buy/resale/page/21190731-3-bhk-apartment-in-sector-86-for-rs-24000000",
+          "label": "Listing site"
+        },
+        "Handovers": {
+          "value": "DLF reports over 350 handovers.",
+          "url": "https://www.dlf.in/premium",
+          "label": "DLF or RERA"
+        },
+        "Example sizes": {
+          "value": "1,860–1,930 sq ft built-up · 3 BHK listings",
+          "url": "https://housing.com/in/buy/gurgaon/sector-86-gid/projects/dlf-the-skycourt-pid/3bhk-fid/",
+          "label": "Listing site"
+        },
+        "Cyber Hub": {
+          "value": "33 min · 25.2 km",
+          "url": "https://router.project-osrm.org/route/v1/driving/76.9347123,28.397085;77.0887,28.4949?overview=false",
+          "label": "Own estimate",
+          "seconds": 1959.7,
+          "meters": 25216.2,
+          "origin": "https://theskycourtproject.dlf.in/",
+          "end": "https://mapcarta.com/W1449268449",
+          "note": "DLF map centre · OSRM car, no traffic · 16 Dec 2026",
+          "snapMeters": [
+            8.760153241,
+            79.40614702
+          ]
+        },
+        "IGI T3": {
+          "value": "35 min · 35.2 km",
+          "url": "https://router.project-osrm.org/route/v1/driving/76.9347123,28.397085;77.08417,28.55485?overview=false",
+          "label": "Own estimate",
+          "seconds": 2099.1,
+          "meters": 35227.9,
+          "origin": "https://theskycourtproject.dlf.in/",
+          "end": "https://mapcarta.com/W51419058",
+          "note": "DLF map centre · OSRM car, no traffic · 16 Dec 2026",
+          "snapMeters": [
+            8.760153241,
+            96.10176191
+          ]
+        },
+        "Registration": null,
+        "RERA date": null,
+        "Payment": null
+      },
+      "photos": [
+        {
+          "value": "Directory image · may be illustrative",
+          "url": "https://www.dlf.in/images/projects/9.jpg",
+          "label": "DLF or RERA"
+        },
+        {
+          "value": "DLF gallery · balcony",
+          "url": "https://theskycourtproject.dlf.in/assets/Gallery01.jpg",
+          "label": "DLF or RERA"
+        }
+      ],
+      "pitch": {
+        "value": "The skydeck adds outdoor space to a family apartment.",
+        "url": "https://theskycourtproject.dlf.in/",
+        "label": "Pitch idea"
+      },
+      "check": {
+        "value": "Visit during office hours to test the drive and ask about deck maintenance.",
+        "url": "https://theskycourtproject.dlf.in/",
+        "label": "Pitch idea"
+      },
+      "beds": [
+        3
+      ]
+    },
+    {
+      "id": "p12",
+      "name": "The Valley",
+      "city": "Panchkula",
+      "source": {
+        "value": "The Valley",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "website": "https://thevalleyproject.dlf.in/",
+      "depth": "overview",
+      "location": {
+        "value": "Panchkula",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "form": {
+        "value": "Low Rise Floors",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "size": {
+        "value": "2 BHK,3 BHK, 4 BHK",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "status": {
+        "value": "Sold out",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "soldOut": true,
+      "booking": null,
+      "history": [],
+      "resale": [],
+      "facts": {
+        "Registration": null,
+        "RERA date": null,
+        "DLF possession": null,
+        "Payment": null,
+        "Amenities": null,
+        "School": null,
+        "Cyber Hub": null,
+        "IGI T3": null,
+        "Airport claim": null
+      },
+      "photos": [
+        {
+          "value": "Directory image · may be illustrative",
+          "url": "https://www.dlf.in/images/projects/12.jpg",
+          "label": "DLF or RERA"
+        }
+      ],
+      "pitch": {
+        "value": "Sports courts and a clubhouse in a low-rise setting.",
+        "url": "https://thevalleyproject.dlf.in/",
+        "label": "Pitch idea"
+      },
+      "check": {
+        "value": "Check which block and club terms apply.",
+        "url": "https://thevalleyproject.dlf.in/",
+        "label": "Pitch idea"
+      },
+      "beds": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "p13",
+      "name": "Hyde Park",
+      "city": "Chandigarh",
+      "source": {
+        "value": "Hyde Park",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "website": "https://hydeparkproject.dlf.in/",
+      "depth": "overview",
+      "location": {
+        "value": "Mullanpur",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "form": {
+        "value": "Plots",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "size": null,
+      "status": {
+        "value": "Sold out",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "soldOut": true,
+      "booking": null,
+      "history": [],
+      "resale": [],
+      "facts": {
+        "Directory issue": {
+          "value": "The directory pairs plots with a 3 BHK size. Plot dimensions need confirmation.",
+          "url": "https://www.dlf.in/listing.php",
+          "label": "DLF or RERA"
+        },
+        "Registration": null,
+        "RERA date": null,
+        "DLF possession": null,
+        "Payment": null,
+        "Amenities": null,
+        "School": null,
+        "Cyber Hub": null,
+        "IGI T3": null,
+        "Airport claim": null
+      },
+      "photos": [
+        {
+          "value": "Directory image · may be illustrative",
+          "url": "https://www.dlf.in/images/projects/13.jpg",
+          "label": "DLF or RERA"
+        }
+      ],
+      "pitch": {
+        "value": "Landscaped township with a clubhouse and school land.",
+        "url": "https://hydeparkproject.dlf.in/",
+        "label": "Pitch idea"
+      },
+      "check": {
+        "value": "Resolve the directory’s plot and bedroom mismatch.",
+        "url": "https://hydeparkproject.dlf.in/",
+        "label": "Pitch idea"
+      },
+      "beds": []
+    },
+    {
+      "id": "p14",
+      "name": "Commander's Court",
+      "city": "Chennai",
+      "source": {
+        "value": "Commander's Court",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "website": "https://commanderscourt.dlf.in/",
+      "depth": "overview",
+      "location": {
+        "value": "Egmore",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "form": {
+        "value": "High Rise Apartments",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "size": {
+        "value": "Studio, 3 BHK, 4 BHK, Duplex",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "status": {
+        "value": "Sold out",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "soldOut": true,
+      "booking": null,
+      "history": [],
+      "resale": [
+        {
+          "value": 3.25,
+          "url": "https://housing.com/in/buy/resale/page/21166259-3-bhk-apartment-in-egmore-for-rs-32500000",
+          "label": "Listing site",
+          "observed": "2026-12",
+          "bhk": 3,
+          "description": "Sample ask"
+        }
+      ],
+      "facts": {
+        "Registration": null,
+        "RERA date": null,
+        "DLF possession": null,
+        "Payment": null,
+        "Amenities": null,
+        "School": null,
+        "Cyber Hub": null,
+        "IGI T3": null,
+        "Airport claim": null
+      },
+      "photos": [
+        {
+          "value": "Directory image · may be illustrative",
+          "url": "https://www.dlf.in/images/projects/14.jpg",
+          "label": "DLF or RERA"
+        }
+      ],
+      "pitch": {
+        "value": "Pool and play space in central Egmore.",
+        "url": "https://commanderscourt.dlf.in/",
+        "label": "Pitch idea"
+      },
+      "check": {
+        "value": "Ask about parking allocation and maintenance costs.",
+        "url": "https://commanderscourt.dlf.in/",
+        "label": "Pitch idea"
+      },
+      "beds": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "p15",
+      "name": "New Town Heights",
+      "city": "Kochi",
+      "source": {
+        "value": "New Town Heights",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "website": "https://nthkakkanad.dlf.in/",
+      "depth": "overview",
+      "location": {
+        "value": "Kakkanad",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "form": {
+        "value": "High Rise Apartments",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "size": {
+        "value": "2 BHK, 3 BHK",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "status": {
+        "value": "Sold out",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "soldOut": true,
+      "booking": null,
+      "history": [],
+      "resale": [],
+      "facts": {
+        "Registration": null,
+        "RERA date": null,
+        "DLF possession": null,
+        "Payment": null,
+        "Amenities": null,
+        "School": null,
+        "Cyber Hub": null,
+        "IGI T3": null,
+        "Airport claim": null
+      },
+      "photos": [
+        {
+          "value": "Directory image · may be illustrative",
+          "url": "https://www.dlf.in/images/projects/16.jpg",
+          "label": "DLF or RERA"
+        }
+      ],
+      "pitch": {
+        "value": "Clubhouse, yoga and a book café in Kakkanad.",
+        "url": "https://nthkakkanad.dlf.in/",
+        "label": "Pitch idea"
+      },
+      "check": {
+        "value": "Verify the floor, parking and lift access.",
+        "url": "https://nthkakkanad.dlf.in/",
+        "label": "Pitch idea"
+      },
+      "beds": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "p16",
+      "name": "The Crest",
+      "city": "Gurugram",
+      "source": {
+        "value": "The Crest",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "website": "https://thecrestproject.dlf.in/",
+      "depth": "overview",
+      "location": {
+        "value": "Sector 54",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "form": {
+        "value": "High Rise Apartments",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "size": {
+        "value": "3 BHK and above",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "status": {
+        "value": "Ready to move",
+        "url": "https://housing.com/in/buy/gurgaon/crest-gurgaon-dlf-phase-5-gid/ready-to-move-fid/",
+        "label": "Listing site"
+      },
+      "soldOut": true,
+      "booking": null,
+      "history": [
+        {
+          "value": 6.5,
+          "url": "https://www.dlf.in/edm/Oasis-March.pdf#page=2",
+          "label": "DLF or RERA",
+          "observed": "2026-12",
+          "bhk": [
+            3,
+            4
+          ],
+          "description": "Oasis archive · from"
+        }
+      ],
+      "resale": [
+        {
+          "value": [
+            13.75,
+            18
+          ],
+          "url": "https://housing.com/in/buy/gurgaon/crest-gurgaon-dlf-phase-5-gid/ready-to-move-fid/",
+          "label": "Listing site",
+          "observed": "2026-12",
+          "bhk": 3,
+          "description": "Selected asks only",
+          "size": "2,578–3,000 sq ft built-up"
+        }
+      ],
+      "facts": {
+        "Corridor": {
+          "value": "The sales gallery is on Raghvendra Marg, formerly Golf Course Road. Verify the building entrance.",
+          "url": "https://thecrestproject.dlf.in/contact-us.asp",
+          "label": "DLF or RERA"
+        },
+        "Example sizes": {
+          "value": "2,578–3,000 sq ft built-up · 3 BHK listings",
+          "url": "https://housing.com/in/buy/gurgaon/crest-gurgaon-dlf-phase-5-gid/ready-to-move-fid/",
+          "label": "Listing site"
+        },
+        "Registration": null,
+        "RERA date": null,
+        "DLF possession": null,
+        "Payment": null,
+        "Amenities": null,
+        "School": null,
+        "Cyber Hub": null,
+        "IGI T3": null,
+        "Airport claim": null
+      },
+      "photos": [
+        {
+          "value": "Directory image · may be illustrative",
+          "url": "https://www.dlf.in/images/projects/18.jpg",
+          "label": "DLF or RERA"
+        }
+      ],
+      "pitch": {
+        "value": "Landscaped grounds and golf courses nearby.",
+        "url": "https://www.dlf.in/luxury",
+        "label": "Pitch idea"
+      },
+      "check": {
+        "value": "Do not imply golf membership or a guaranteed view.",
+        "url": "https://www.dlf.in/luxury",
+        "label": "Pitch idea"
+      },
+      "beds": [
+        3
+      ]
+    },
+    {
+      "id": "p17",
+      "name": "King's Court",
+      "city": "Delhi",
+      "source": {
+        "value": "King's Court",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "website": "https://www.dlf.in/homes/superluxury/kings-court/",
+      "depth": "overview",
+      "location": {
+        "value": "Greater Kailash-2",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "form": {
+        "value": "High Rise Apartments",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "size": {
+        "value": "3 BHK sample",
+        "url": "https://housing.com/in/buy/resale/page/21248743-3-bhk-apartment-in-greater-kailash-ii-for-rs-165000000-v2",
+        "label": "Listing site"
+      },
+      "status": {
+        "value": "Ready to move",
+        "url": "https://www.dlf.in/homes/superluxury/",
+        "label": "DLF or RERA"
+      },
+      "soldOut": true,
+      "booking": null,
+      "history": [],
+      "resale": [
+        {
+          "value": 16.5,
+          "url": "https://housing.com/in/buy/resale/page/21248743-3-bhk-apartment-in-greater-kailash-ii-for-rs-165000000-v2",
+          "label": "Listing site",
+          "observed": "2026-12",
+          "bhk": 3,
+          "description": "Sample ask"
+        }
+      ],
+      "facts": {
+        "Registration": null,
+        "RERA date": null,
+        "DLF possession": null,
+        "Payment": null,
+        "Amenities": null,
+        "School": null,
+        "Cyber Hub": null,
+        "IGI T3": null,
+        "Airport claim": null
+      },
+      "photos": [
+        {
+          "value": "Directory image · may be illustrative",
+          "url": "https://www.dlf.in/images/projects/19.jpg",
+          "label": "DLF or RERA"
+        }
+      ],
+      "pitch": {
+        "value": "Pool café and concierge service near Greater Kailash.",
+        "url": "https://www.dlf.in/homes/superluxury/kings-court/",
+        "label": "Pitch idea"
+      },
+      "check": {
+        "value": "Verify the resale documents and unit area.",
+        "url": "https://www.dlf.in/homes/superluxury/kings-court/",
+        "label": "Pitch idea"
+      },
+      "beds": [
+        3
+      ]
+    },
+    {
+      "id": "p18",
+      "name": "The Grove",
+      "city": "Gurugram",
+      "source": {
+        "value": "The Grove",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "website": "https://thegrove.dlf.in/",
+      "depth": "overview",
+      "location": {
+        "value": "Sector 54",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "form": {
+        "value": "Low Rise Floors",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "size": {
+        "value": "4 BHK, 5 BHK",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "status": {
+        "value": "Sold out",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "soldOut": true,
+      "booking": null,
+      "history": [],
+      "resale": [],
+      "facts": {
+        "Registration": null,
+        "RERA date": null,
+        "DLF possession": null,
+        "Payment": null,
+        "Amenities": null,
+        "School": null,
+        "Cyber Hub": null,
+        "IGI T3": null,
+        "Airport claim": null
+      },
+      "photos": [
+        {
+          "value": "Directory image · may be illustrative",
+          "url": "https://www.dlf.in/images/projects/24.jpg",
+          "label": "DLF or RERA"
+        }
+      ],
+      "pitch": {
+        "value": "Low-rise homes with outdoor space off a tree-lined boulevard.",
+        "url": "https://thegrove.dlf.in/",
+        "label": "Pitch idea"
+      },
+      "check": {
+        "value": "Check terrace rights and separate Club5 terms.",
+        "url": "https://thegrove.dlf.in/",
+        "label": "Pitch idea"
+      },
+      "beds": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "p19",
+      "name": "The Arbour",
+      "city": "Gurugram",
+      "source": {
+        "value": "The Arbour",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "website": "https://www.dlf.in/homes/luxury/thearbour/",
+      "depth": "overview",
+      "location": {
+        "value": "Sector 63",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "form": {
+        "value": "High Rise Apartments",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "size": {
+        "value": "4 BHK",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "status": {
+        "value": "Sold out",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "soldOut": true,
+      "booking": null,
+      "history": [],
+      "resale": [
+        {
+          "value": 12.45,
+          "url": "https://housing.com/in/buy/resale/page/21443464-4-bhk-apartment-in-sector-63-for-rs-124500000",
+          "label": "Listing site",
+          "observed": "2026-12",
+          "bhk": 4,
+          "description": "Sample ask"
+        }
+      ],
+      "facts": {
+        "Registration": null,
+        "RERA date": null,
+        "DLF possession": null,
+        "Payment": null,
+        "Amenities": null,
+        "School": null,
+        "Cyber Hub": null,
+        "IGI T3": null,
+        "Airport claim": null
+      },
+      "photos": [
+        {
+          "value": "Directory image · may be illustrative",
+          "url": "https://www.dlf.in/images/projects/31.jpg",
+          "label": "DLF or RERA"
+        }
+      ],
+      "pitch": {
+        "value": "Large apartment format in the Sector 63 corridor.",
+        "url": "https://www.dlf.in/homes/luxury/thearbour/",
+        "label": "Pitch idea"
+      },
+      "check": {
+        "value": "Verify construction status and transfer eligibility.",
+        "url": "https://www.dlf.in/homes/luxury/thearbour/",
+        "label": "Pitch idea"
+      },
+      "beds": [
+        4
+      ]
+    },
+    {
+      "id": "p20",
+      "name": "The Grand Enclave",
+      "city": "Panipat",
+      "source": {
+        "value": "The Grand Enclave",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "website": "https://www.dlf.in/homes/premium/thegrandenclave/",
+      "depth": "overview",
+      "location": {
+        "value": "Sector 40",
+        "url": "https://www.dlf.in/homes/premium/thegrandenclave/",
+        "label": "DLF or RERA"
+      },
+      "form": {
+        "value": "Plots",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "size": null,
+      "status": {
+        "value": "Sold out",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "soldOut": true,
+      "booking": null,
+      "history": [],
+      "resale": [],
+      "facts": {
+        "Registration": null,
+        "RERA date": null,
+        "DLF possession": null,
+        "Payment": null,
+        "Amenities": null,
+        "School": null,
+        "Cyber Hub": null,
+        "IGI T3": null,
+        "Airport claim": null
+      },
+      "photos": [
+        {
+          "value": "Directory image · may be illustrative",
+          "url": "https://www.dlf.in/images/projects/29.jpg",
+          "label": "DLF or RERA"
+        }
+      ],
+      "pitch": {
+        "value": "A plotted development in Sector 40 for a custom home.",
+        "url": "https://www.dlf.in/homes/premium/thegrandenclave/",
+        "label": "Pitch idea"
+      },
+      "check": {
+        "value": "Confirm plot area and allowed building envelope.",
+        "url": "https://www.dlf.in/homes/premium/thegrandenclave/",
+        "label": "Pitch idea"
+      },
+      "beds": []
+    },
+    {
+      "id": "p21",
+      "name": "The Valley Orchard",
+      "city": "Panchkula",
+      "source": {
+        "value": "The Valley Orchard",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "website": "https://www.dlf.in/homes/premium/thevalleyorchard/",
+      "depth": "overview",
+      "location": {
+        "value": "Panchkula",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "form": {
+        "value": "Low Rise Floors",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "size": {
+        "value": "3 BHK with or without study",
+        "url": "https://www.dlf.in/homes/premium/thevalleyorchard/",
+        "label": "DLF or RERA"
+      },
+      "status": {
+        "value": "Sold out",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "soldOut": true,
+      "booking": null,
+      "history": [],
+      "resale": [],
+      "facts": {
+        "Registration": null,
+        "RERA date": null,
+        "DLF possession": null,
+        "Payment": null,
+        "Amenities": null,
+        "School": null,
+        "Cyber Hub": null,
+        "IGI T3": null,
+        "Airport claim": null
+      },
+      "photos": [
+        {
+          "value": "Directory image · may be illustrative",
+          "url": "https://www.dlf.in/images/projects/30.jpg",
+          "label": "DLF or RERA"
+        }
+      ],
+      "pitch": {
+        "value": "Riverside landscaping with a study option.",
+        "url": "https://www.dlf.in/homes/premium/thevalleyorchard/",
+        "label": "Pitch idea"
+      },
+      "check": {
+        "value": "Check floor access and whether the study is included.",
+        "url": "https://www.dlf.in/homes/premium/thevalleyorchard/",
+        "label": "Pitch idea"
+      },
+      "beds": [
+        3
+      ]
+    },
+    {
+      "id": "p22",
+      "name": "Privana South",
+      "city": "Gurugram",
+      "source": {
+        "value": "DLF Privana South",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "website": "https://www.dlf.in/homes/luxury/privana/",
+      "depth": "overview",
+      "location": {
+        "value": "Sector 77",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "form": {
+        "value": "High Rise Apartments",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "size": {
+        "value": "4 BHK+S, Penthouse",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "status": {
+        "value": "Under construction",
+        "url": "https://www.dlf.in/homes/luxury/privana/",
+        "label": "DLF or RERA"
+      },
+      "soldOut": true,
+      "booking": null,
+      "history": [],
+      "resale": [],
+      "facts": {
+        "Registration": {
+          "value": "GGM/772/504/2023/116",
+          "url": "https://www.dlf.in/homes/luxury/privana/",
+          "label": "DLF or RERA"
+        },
+        "RERA date": null,
+        "DLF possession": null,
+        "Payment": null,
+        "Amenities": null,
+        "School": null,
+        "Cyber Hub": null,
+        "IGI T3": null,
+        "Airport claim": null
+      },
+      "photos": [
+        {
+          "value": "Directory image · may be illustrative",
+          "url": "https://www.dlf.in/images/projects/33.jpg",
+          "label": "DLF or RERA"
+        }
+      ],
+      "pitch": {
+        "value": "Aravalli setting with penthouse options.",
+        "url": "https://www.dlf.in/homes/luxury/privana/",
+        "label": "Pitch idea"
+      },
+      "check": {
+        "value": "Verify the tower and view. Request the registered plan.",
+        "url": "https://www.dlf.in/homes/luxury/privana/",
+        "label": "Pitch idea"
+      },
+      "beds": [
+        4
+      ]
+    },
+    {
+      "id": "p23",
+      "name": "Privana West",
+      "city": "Gurugram",
+      "source": {
+        "value": "DLF Privana West",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "website": "https://www.dlf.in/homes/luxury/privanawest/",
+      "depth": "profile",
+      "location": {
+        "value": "Sector 76",
+        "url": "https://www.dlf.in/homes/luxury/privanawest/",
+        "label": "DLF or RERA"
+      },
+      "form": {
+        "value": "High Rise Apartments",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "size": {
+        "value": "4 BHK · ~3,575 sq ft + penthouse options",
+        "url": "https://www.dlf.in/homes/blogs/dlf-privana-west-resale",
+        "label": "DLF or RERA"
+      },
+      "status": {
+        "value": "Under construction",
+        "url": "https://www.dlf.in/homes/luxury/privanawest/",
+        "label": "DLF or RERA"
+      },
+      "soldOut": true,
+      "booking": null,
+      "history": [],
+      "resale": [
+        {
+          "value": 6.9,
+          "url": "https://housing.com/in/buy/resale/page/20002070-4-bhk-apartment-in-sector-76-for-rs-69000000",
+          "label": "Listing site",
+          "observed": "2026-12",
+          "bhk": 4,
+          "description": "Sample ask"
+        },
+        {
+          "value": 6.97,
+          "url": "https://housing.com/in/buy/resale/page/20673949-4-bhk-apartment-in-sector-76-for-rs-69700000",
+          "label": "Listing site",
+          "observed": "2026-12",
+          "bhk": 4,
+          "description": "Sample ask"
+        }
+      ],
+      "facts": {
+        "Location conflict": {
+          "value": "Directory says Sector 77. Project FAQ says Sector 76.",
+          "url": "https://www.dlf.in/listing.php",
+          "label": "DLF or RERA"
+        },
+        "Registration": {
+          "value": "GGM/819/551/2024/46",
+          "url": "https://www.dlf.in/homes/luxury/privanawest/",
+          "label": "DLF or RERA"
+        },
+        "RERA date": {
+          "value": "31 Mar 2032 · completion in the registration application",
+          "url": "https://haryanarera.gov.in/project/view_uploaded_Document_open/3d379c2b6eNDUzNjU%3D#page=1",
+          "label": "DLF or RERA"
+        },
+        "DLF possession": {
+          "value": "Dec 2028 · DLF FAQ target",
+          "url": "https://www.dlf.in/homes/luxury/privanawest/",
+          "label": "DLF or RERA"
+        },
+        "Size conflict": {
+          "value": "DLF also describes about 3,577 sq ft. Confirm carpet area from the unit plan.",
+          "url": "https://www.dlf.in/homes/blogs/dlf-privana-west-large-4bhk",
+          "label": "DLF or RERA"
+        },
+        "Amenities": {
+          "value": "Landscaping and a critical care unit are listed. Confirm delivery and operating arrangements.",
+          "url": "https://www.dlf.in/homes/luxury/privanawest/",
+          "label": "DLF or RERA"
+        },
+        "Nearby": {
+          "value": "R L International School and Miracles Apollo Cradle/Spectra. Verify gate distance.",
+          "url": "https://www.dlf.in/homes/luxury/privanawest/",
+          "label": "DLF or RERA"
+        },
+        "Payment": {
+          "value": "Archived standard plan. ₹50 lakh on application counts toward 10% by day 30. Then 15% by month 4, seven 10% instalments tied to construction and OC, and 5% at possession offer.",
+          "url": "https://www.dlf.in/homes/luxury/privanawest/pdf/application_form.pdf#page=26",
+          "label": "DLF or RERA"
+        },
+        "Cyber Hub": {
+          "value": "19 min · 12.2 km",
+          "url": "https://router.project-osrm.org/route/v1/driving/77.021,28.451;77.0887,28.4949?overview=false",
+          "label": "Own estimate",
+          "seconds": 1156.4,
+          "meters": 12181.4,
+          "origin": "https://www.dlf.in/homes/luxury/privanawest/",
+          "end": "https://mapcarta.com/W1449268449",
+          "note": "DLF page coordinates · OSRM car, no traffic · 16 Dec 2026",
+          "snapMeters": [
+            22.22924011,
+            79.40614702
+          ]
+        },
+        "IGI T3": {
+          "value": "25 min · 19.4 km",
+          "url": "https://router.project-osrm.org/route/v1/driving/77.021,28.451;77.08417,28.55485?overview=false",
+          "label": "Own estimate",
+          "seconds": 1514.1,
+          "meters": 19443.8,
+          "origin": "https://www.dlf.in/homes/luxury/privanawest/",
+          "end": "https://mapcarta.com/W51419058",
+          "note": "DLF page coordinates · OSRM car, no traffic · 16 Dec 2026",
+          "snapMeters": [
+            22.22924011,
+            96.10176191
+          ]
+        },
+        "School": null,
+        "Airport claim": null
+      },
+      "photos": [
+        {
+          "value": "Directory image · may be illustrative",
+          "url": "https://www.dlf.in/images/projects/34.jpg",
+          "label": "DLF or RERA"
+        },
+        {
+          "value": "DLF marketing landscape · illustrative",
+          "url": "https://www.dlf.in/homes/luxury/privanawest/img/banner/section_3_banner_1.jpg",
+          "label": "DLF or RERA"
+        }
+      ],
+      "pitch": {
+        "value": "Open space and privacy between homes are the strongest talking points.",
+        "url": "https://www.dlf.in/homes/blogs/dlf-privana-west-resale",
+        "label": "Pitch idea"
+      },
+      "check": {
+        "value": "Resolve the sector, completion dates and area basis in writing before discussing a move.",
+        "url": "https://www.dlf.in/homes/blogs/dlf-privana-west-resale",
+        "label": "Pitch idea"
+      },
+      "beds": [
+        4
+      ]
+    },
+    {
+      "id": "p24",
+      "name": "DLF City Phase I & II",
+      "city": "Gurugram",
+      "source": {
+        "value": "DLF City Floors- Phase I & II",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "website": "https://www.dlf.in/homes/premium/independentfloors/phase-h/",
+      "depth": "overview",
+      "location": {
+        "value": "Phase I & II",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "form": {
+        "value": "Low Rise Apartments",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "size": {
+        "value": "4 BHK Apartment",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "status": {
+        "value": "Sold out",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "soldOut": true,
+      "booking": null,
+      "history": [
+        {
+          "value": 4.25,
+          "url": "https://www.dlf.in/pdf/Hi_DLF_CIRCLE-compressed.pdf#page=13",
+          "label": "DLF or RERA",
+          "observed": "2026-12",
+          "bhk": 4,
+          "description": "Circle archive · from"
+        }
+      ],
+      "resale": [],
+      "facts": {
+        "Office": {
+          "value": "Cyber City · 3.4 km",
+          "url": "https://www.dlf.in/homes/premium/independentfloors/phase-h/",
+          "label": "DLF or RERA"
+        },
+        "Registration": null,
+        "RERA date": null,
+        "DLF possession": null,
+        "Payment": null,
+        "Amenities": null,
+        "School": null,
+        "Cyber Hub": null,
+        "IGI T3": null,
+        "Airport claim": null
+      },
+      "photos": [
+        {
+          "value": "Directory image · may be illustrative",
+          "url": "https://www.dlf.in/images/projects/35.jpg",
+          "label": "DLF or RERA"
+        }
+      ],
+      "pitch": {
+        "value": "Low-rise format with access to offices in Cyber City.",
+        "url": "https://www.dlf.in/homes/premium/independentfloors/phase-h/",
+        "label": "Pitch idea"
+      },
+      "check": {
+        "value": "Check whether the advertised corner layout applies.",
+        "url": "https://www.dlf.in/homes/premium/independentfloors/phase-h/",
+        "label": "Pitch idea"
+      },
+      "beds": [
+        4
+      ]
+    },
+    {
+      "id": "p25",
+      "name": "Privana North",
+      "city": "Gurugram",
+      "source": {
+        "value": "DLF Privana North",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "website": "https://www.dlf.in/homes/luxury/privananorth/",
+      "depth": "overview",
+      "location": {
+        "value": "Sector 77",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "form": {
+        "value": "High Rise Apartments",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "size": {
+        "value": "4 BHK+S, Penthouse",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "status": {
+        "value": "Under construction",
+        "url": "https://www.dlf.in/homes/luxury/privananorth/",
+        "label": "DLF or RERA"
+      },
+      "soldOut": true,
+      "booking": null,
+      "history": [],
+      "resale": [
+        {
+          "value": 9.8,
+          "url": "https://housing.com/in/buy/resale/page/21604821-4-bhk-apartment-in-sector-77-for-rs-98000000",
+          "label": "Listing site",
+          "observed": "2026-12",
+          "bhk": 4,
+          "description": "Sample ask"
+        }
+      ],
+      "facts": {
+        "Registration": {
+          "value": "GGM/954/686/2025/57",
+          "url": "https://www.dlf.in/homes/luxury/privananorth/",
+          "label": "DLF or RERA"
+        },
+        "RERA date": null,
+        "DLF possession": null,
+        "Payment": null,
+        "Amenities": null,
+        "School": null,
+        "Cyber Hub": null,
+        "IGI T3": null,
+        "Airport claim": null
+      },
+      "photos": [
+        {
+          "value": "Directory image · may be illustrative",
+          "url": "https://www.dlf.in/images/projects/36.jpg",
+          "label": "DLF or RERA"
+        }
+      ],
+      "pitch": {
+        "value": "High-rise homes with access to the southern Gurugram road network.",
+        "url": "https://www.dlf.in/homes/luxury/privananorth/",
+        "label": "Pitch idea"
+      },
+      "check": {
+        "value": "Ask for a construction update and confirm tower-specific handover.",
+        "url": "https://www.dlf.in/homes/luxury/privananorth/",
+        "label": "Pitch idea"
+      },
+      "beds": [
+        4
+      ]
+    },
+    {
+      "id": "p26",
+      "name": "The Aureva",
+      "city": "Gurugram",
+      "source": {
+        "value": "The Aureva",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "website": "https://theaureva.dlf.in/",
+      "depth": "overview",
+      "location": {
+        "value": "Sector 63",
+        "url": "https://theaureva.dlf.in/",
+        "label": "DLF or RERA"
+      },
+      "form": {
+        "value": "High Rise Apartments",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "size": {
+        "value": "4 BHK",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "status": {
+        "value": "Sold out",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "soldOut": true,
+      "booking": null,
+      "history": [],
+      "resale": [
+        {
+          "value": 11.38,
+          "url": "https://housing.com/in/buy/resale/page/21510022-4-bhk-apartment-in-sector-63-for-rs-113800000",
+          "label": "Listing site",
+          "observed": "2026-12",
+          "bhk": 4,
+          "description": "Sample ask"
+        }
+      ],
+      "facts": {
+        "Registration": null,
+        "RERA date": null,
+        "DLF possession": null,
+        "Payment": null,
+        "Amenities": null,
+        "School": null,
+        "Cyber Hub": null,
+        "IGI T3": null,
+        "Airport claim": null
+      },
+      "photos": [
+        {
+          "value": "Directory image · may be illustrative",
+          "url": "https://www.dlf.in/images/projects/39.jpg",
+          "label": "DLF or RERA"
+        }
+      ],
+      "pitch": {
+        "value": "Retirement-oriented living in Sector 63.",
+        "url": "https://www.dlf.in/home_press_releases/dlf_announces_complete_sell_out_of_the_aureva_october_2026.pdf#page=1",
+        "label": "Pitch idea"
+      },
+      "check": {
+        "value": "Verify eligibility and ongoing care charges.",
+        "url": "https://www.dlf.in/home_press_releases/dlf_announces_complete_sell_out_of_the_aureva_october_2026.pdf#page=1",
+        "label": "Pitch idea"
+      },
+      "beds": [
+        4
+      ]
+    },
+    {
+      "id": "p27",
+      "name": "The Valley Gardens",
+      "city": "Panchkula",
+      "source": {
+        "value": "The Valley Gardens",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "website": "https://www.dlf.in/homes/premium/thevalleygardens/",
+      "depth": "overview",
+      "location": {
+        "value": "Sector 3",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "form": {
+        "value": "Low Rise Floors",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "size": {
+        "value": "3, 4 BHK + study",
+        "url": "https://www.dlf.in/homes/premium/thevalleygardens/",
+        "label": "DLF or RERA"
+      },
+      "status": {
+        "value": "Sold out · build status unclear",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "soldOut": true,
+      "booking": null,
+      "history": [],
+      "resale": [],
+      "facts": {
+        "Category page": {
+          "value": "Under construction on the Premium page. Confirm the specific release.",
+          "url": "https://www.dlf.in/homes/premium/",
+          "label": "DLF or RERA"
+        },
+        "Registration": null,
+        "RERA date": null,
+        "DLF possession": null,
+        "Payment": null,
+        "Amenities": null,
+        "School": null,
+        "Cyber Hub": null,
+        "IGI T3": null,
+        "Airport claim": null
+      },
+      "photos": [
+        {
+          "value": "Directory image · may be illustrative",
+          "url": "https://www.dlf.in/images/projects/23.jpg",
+          "label": "DLF or RERA"
+        }
+      ],
+      "pitch": {
+        "value": "Study space and covered stilt parking in Panchkula.",
+        "url": "https://www.dlf.in/homes/premium/thevalleygardens/",
+        "label": "Pitch idea"
+      },
+      "check": {
+        "value": "Clarify which release and floor plan is available.",
+        "url": "https://www.dlf.in/homes/premium/thevalleygardens/",
+        "label": "Pitch idea"
+      },
+      "beds": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "p28",
+      "name": "Alameda Floors",
+      "city": "Gurugram",
+      "source": {
+        "value": "Independent Floors at Alameda",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "website": "https://alamedafloors.dlf.in/",
+      "depth": "overview",
+      "location": {
+        "value": "Alameda, Sector 73",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "form": {
+        "value": "Low Rise Floors",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "size": {
+        "value": "3 BHK, 4 BHK",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "status": {
+        "value": "Sold out · build status unclear",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "soldOut": true,
+      "booking": null,
+      "history": [],
+      "resale": [],
+      "facts": {
+        "Category page": {
+          "value": "Under construction on the Premium page. Confirm the specific release.",
+          "url": "https://www.dlf.in/homes/premium/",
+          "label": "DLF or RERA"
+        },
+        "School": {
+          "value": "Heritage School, Sector 62 · 8.2 km",
+          "url": "https://alamedafloors.dlf.in/",
+          "label": "DLF or RERA"
+        },
+        "Registration": null,
+        "RERA date": null,
+        "DLF possession": null,
+        "Payment": null,
+        "Amenities": null,
+        "Cyber Hub": null,
+        "IGI T3": null,
+        "Airport claim": null
+      },
+      "photos": [
+        {
+          "value": "Directory image · may be illustrative",
+          "url": "https://www.dlf.in/images/projects/5.jpg",
+          "label": "DLF or RERA"
+        }
+      ],
+      "pitch": {
+        "value": "Low-rise living with schools in the surrounding area.",
+        "url": "https://alamedafloors.dlf.in/",
+        "label": "Pitch idea"
+      },
+      "check": {
+        "value": "Ask for a school-run test and exact plot location.",
+        "url": "https://alamedafloors.dlf.in/",
+        "label": "Pitch idea"
+      },
+      "beds": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "p29",
+      "name": "Gardencity Floors",
+      "city": "Gurugram",
+      "source": {
+        "value": "Independent Floors at DLF Gardencity",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "website": "https://dlfgardencityfloors-2.dlf.in/",
+      "depth": "overview",
+      "location": {
+        "value": "Sector 91/ 92",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "form": {
+        "value": "Low Rise Floors",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "size": {
+        "value": "3 BHK, 4 BHK",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "status": {
+        "value": "Sold out · build status unclear",
+        "url": "https://www.dlf.in/listing.php",
+        "label": "DLF or RERA"
+      },
+      "soldOut": true,
+      "booking": null,
+      "history": [],
+      "resale": [
+        {
+          "value": 2.74,
+          "url": "https://housing.com/in/buy/resale/page/21609512-4-bhk-independent-floor-in-sector-92-for-rs-27400000",
+          "label": "Listing site",
+          "observed": "2026-12",
+          "bhk": 4,
+          "description": "Sample ask"
+        }
+      ],
+      "facts": {
+        "Category page": {
+          "value": "Under construction on the Premium page. Confirm the specific release.",
+          "url": "https://www.dlf.in/homes/premium/",
+          "label": "DLF or RERA"
+        },
+        "Registration": null,
+        "RERA date": null,
+        "DLF possession": null,
+        "Payment": null,
+        "Amenities": null,
+        "School": null,
+        "Cyber Hub": null,
+        "IGI T3": null,
+        "Airport claim": null
+      },
+      "photos": [
+        {
+          "value": "Directory image · may be illustrative",
+          "url": "https://www.dlf.in/images/projects/4.jpg",
+          "label": "DLF or RERA"
+        }
+      ],
+      "pitch": {
+        "value": "A choice of layouts across neighbouring sectors.",
+        "url": "https://dlfgardencityfloors-2.dlf.in/",
+        "label": "Pitch idea"
+      },
+      "check": {
+        "value": "Match the sector and plot before comparing floor areas.",
+        "url": "https://dlfgardencityfloors-2.dlf.in/",
+        "label": "Pitch idea"
+      },
+      "beds": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "p30",
+      "name": "Gardencity Enclave",
+      "city": "Gurugram",
+      "source": {
+        "value": "Gardencity Enclave",
+        "url": "https://www.dlf.in/homes/premium/",
+        "label": "DLF or RERA"
+      },
+      "website": "https://gardencityenclave.dlf.in/independent-floors/",
+      "depth": "overview",
+      "location": {
+        "value": "Sector 93",
+        "url": "https://www.dlf.in/homes/premium/",
+        "label": "DLF or RERA"
+      },
+      "form": {
+        "value": "Low-rise floors",
+        "url": "https://www.dlf.in/homes/premium/",
+        "label": "DLF or RERA"
+      },
+      "size": {
+        "value": "3 BHK",
+        "url": "https://www.dlf.in/homes/premium/",
+        "label": "DLF or RERA"
+      },
+      "status": {
+        "value": "Under construction",
+        "url": "https://www.dlf.in/homes/premium/",
+        "label": "DLF or RERA"
+      },
+      "soldOut": false,
+      "booking": null,
+      "history": [],
+      "resale": [],
+      "facts": {
+        "Registration": null,
+        "RERA date": null,
+        "DLF possession": null,
+        "Payment": null,
+        "Amenities": null,
+        "School": null,
+        "Cyber Hub": null,
+        "IGI T3": null,
+        "Airport claim": null
+      },
+      "photos": [
+        {
+          "value": "Directory image · may be illustrative",
+          "url": "https://www.dlf.in/images/projects/25.jpg",
+          "label": "DLF or RERA"
+        }
+      ],
+      "pitch": {
+        "value": "A low-rise option for a family focused on Sector 93.",
+        "url": "https://www.dlf.in/homes/premium/",
+        "label": "Pitch idea"
+      },
+      "check": {
+        "value": "Confirm construction progress and site access.",
+        "url": "https://www.dlf.in/homes/premium/",
+        "label": "Pitch idea"
+      },
+      "beds": [
+        3
+      ]
+    },
+    {
+      "id": "p31",
+      "name": "DLF City Phase I, II & III",
+      "city": "Gurugram",
+      "source": {
+        "value": "DLF City Phase I, II & III",
+        "url": "https://www.dlf.in/homes/premium/",
+        "label": "DLF or RERA"
+      },
+      "website": "https://dlfcityphase1-2-3-floors.dlf.in/",
+      "depth": "overview",
+      "location": {
+        "value": "DLF City",
+        "url": "https://www.dlf.in/homes/premium/",
+        "label": "DLF or RERA"
+      },
+      "form": {
+        "value": "Independent floors",
+        "url": "https://www.dlf.in/homes/premium/",
+        "label": "DLF or RERA"
+      },
+      "size": {
+        "value": "3, 4 BHK",
+        "url": "https://www.dlf.in/homes/premium/",
+        "label": "DLF or RERA"
+      },
+      "status": {
+        "value": "Under construction",
+        "url": "https://www.dlf.in/homes/premium/",
+        "label": "DLF or RERA"
+      },
+      "soldOut": false,
+      "booking": null,
+      "history": [],
+      "resale": [],
+      "facts": {
+        "Office": {
+          "value": "Cyber City · 3 km",
+          "url": "https://dlfcityphase1-2-3-floors.dlf.in/",
+          "label": "DLF or RERA"
+        },
+        "Registration": null,
+        "RERA date": null,
+        "DLF possession": null,
+        "Payment": null,
+        "Amenities": null,
+        "School": null,
+        "Cyber Hub": null,
+        "IGI T3": null,
+        "Airport claim": null
+      },
+      "photos": [
+        {
+          "value": "Directory image · may be illustrative",
+          "url": "https://www.dlf.in/images/projects/3.jpg",
+          "label": "DLF or RERA"
+        }
+      ],
+      "pitch": {
+        "value": "Independent living close to business districts and metro stations.",
+        "url": "https://dlfcityphase1-2-3-floors.dlf.in/",
+        "label": "Pitch idea"
+      },
+      "check": {
+        "value": "Ask which phase, street and registration apply.",
+        "url": "https://dlfcityphase1-2-3-floors.dlf.in/",
+        "label": "Pitch idea"
+      },
+      "beds": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "p32",
+      "name": "Capital Greens",
+      "city": "Delhi",
+      "source": {
+        "value": "Capital Greens",
+        "url": "https://www.dlf.in/premium",
+        "label": "DLF or RERA"
+      },
+      "website": "https://www.dlf.in/premium",
+      "depth": "overview",
+      "location": {
+        "value": "New Delhi",
+        "url": "https://www.dlf.in/premium",
+        "label": "DLF or RERA"
+      },
+      "form": {
+        "value": "Condominiums",
+        "url": "https://www.dlf.in/premium",
+        "label": "DLF or RERA"
+      },
+      "size": null,
+      "status": {
+        "value": "Ready to move",
+        "url": "https://www.dlf.in/premium",
+        "label": "DLF or RERA"
+      },
+      "soldOut": false,
+      "booking": null,
+      "history": [],
+      "resale": [],
+      "facts": {
+        "Registration": null,
+        "RERA date": null,
+        "DLF possession": null,
+        "Payment": null,
+        "Amenities": null,
+        "School": null,
+        "Cyber Hub": null,
+        "IGI T3": null,
+        "Airport claim": null
+      },
+      "photos": [],
+      "pitch": {
+        "value": "Condominium living with green space in Delhi.",
+        "url": "https://www.dlf.in/premium",
+        "label": "Pitch idea"
+      },
+      "check": {
+        "value": "Check building, service charges and current owner availability.",
+        "url": "https://www.dlf.in/premium",
+        "label": "Pitch idea"
+      },
+      "beds": []
+    },
+    {
+      "id": "p33",
+      "name": "MyPad",
+      "city": "Lucknow",
+      "source": {
+        "value": "MyPad",
+        "url": "https://www.dlf.in/premium",
+        "label": "DLF or RERA"
+      },
+      "website": "https://mypadproject.dlf.in/",
+      "depth": "overview",
+      "location": {
+        "value": "Lucknow",
+        "url": "https://www.dlf.in/premium",
+        "label": "DLF or RERA"
+      },
+      "form": {
+        "value": "Urban residences",
+        "url": "https://www.dlf.in/premium",
+        "label": "DLF or RERA"
+      },
+      "size": null,
+      "status": {
+        "value": "Ready to move",
+        "url": "https://www.dlf.in/premium",
+        "label": "DLF or RERA"
+      },
+      "soldOut": false,
+      "booking": null,
+      "history": [],
+      "resale": [],
+      "facts": {
+        "Registration": null,
+        "RERA date": null,
+        "DLF possession": null,
+        "Payment": null,
+        "Amenities": null,
+        "School": null,
+        "Cyber Hub": null,
+        "IGI T3": null,
+        "Airport claim": null
+      },
+      "photos": [],
+      "pitch": {
+        "value": "A compact city base for a Lucknow buyer.",
+        "url": "https://www.dlf.in/premium",
+        "label": "Pitch idea"
+      },
+      "check": {
+        "value": "Verify use permissions and residential suitability.",
+        "url": "https://www.dlf.in/premium",
+        "label": "Pitch idea"
+      },
+      "beds": []
+    },
+    {
+      "id": "p34",
+      "name": "Gardencity Lucknow",
+      "city": "Lucknow",
+      "source": {
+        "value": "Gardencity Lucknow",
+        "url": "https://www.dlf.in/premium",
+        "label": "DLF or RERA"
+      },
+      "website": "https://www.dlf.in/premium",
+      "depth": "overview",
+      "location": {
+        "value": "Lucknow",
+        "url": "https://www.dlf.in/premium",
+        "label": "DLF or RERA"
+      },
+      "form": {
+        "value": "Mixed township",
+        "url": "https://www.dlf.in/premium",
+        "label": "DLF or RERA"
+      },
+      "size": null,
+      "status": {
+        "value": "Ready to move",
+        "url": "https://www.dlf.in/premium",
+        "label": "DLF or RERA"
+      },
+      "soldOut": false,
+      "booking": null,
+      "history": [],
+      "resale": [],
+      "facts": {
+        "Registration": null,
+        "RERA date": null,
+        "DLF possession": null,
+        "Payment": null,
+        "Amenities": null,
+        "School": null,
+        "Cyber Hub": null,
+        "IGI T3": null,
+        "Airport claim": null
+      },
+      "photos": [],
+      "pitch": {
+        "value": "A township mixing homes with retail and hospitality.",
+        "url": "https://www.dlf.in/premium",
+        "label": "Pitch idea"
+      },
+      "check": {
+        "value": "Confirm the residential phase and services.",
+        "url": "https://www.dlf.in/premium",
+        "label": "Pitch idea"
+      },
+      "beds": []
+    },
+    {
+      "id": "p35",
+      "name": "Gardencity Indore",
+      "city": "Indore",
+      "source": {
+        "value": "Gardencity Indore",
+        "url": "https://www.dlf.in/premium",
+        "label": "DLF or RERA"
+      },
+      "website": "https://www.dlf.in/premium",
+      "depth": "overview",
+      "location": {
+        "value": "Indore",
+        "url": "https://www.dlf.in/premium",
+        "label": "DLF or RERA"
+      },
+      "form": {
+        "value": "Township",
+        "url": "https://www.dlf.in/premium",
+        "label": "DLF or RERA"
+      },
+      "size": null,
+      "status": {
+        "value": "Ready to move",
+        "url": "https://www.dlf.in/premium",
+        "label": "DLF or RERA"
+      },
+      "soldOut": false,
+      "booking": null,
+      "history": [],
+      "resale": [],
+      "facts": {
+        "Registration": null,
+        "RERA date": null,
+        "DLF possession": null,
+        "Payment": null,
+        "Amenities": null,
+        "School": null,
+        "Cyber Hub": null,
+        "IGI T3": null,
+        "Airport claim": null
+      },
+      "photos": [],
+      "pitch": {
+        "value": "Landscaped gardens and open space in Indore.",
+        "url": "https://www.dlf.in/premium",
+        "label": "Pitch idea"
+      },
+      "check": {
+        "value": "Check the individual parcel and title.",
+        "url": "https://www.dlf.in/premium",
+        "label": "Pitch idea"
+      },
+      "beds": []
+    },
+    {
+      "id": "p36",
+      "name": "The Aralias",
+      "city": "Gurugram",
+      "source": {
+        "value": "The Aralias",
+        "url": "https://golflinks.dlf.in/",
+        "label": "DLF or RERA"
+      },
+      "website": "https://golflinks.dlf.in/",
+      "depth": "overview",
+      "location": {
+        "value": "DLF5",
+        "url": "https://golflinks.dlf.in/",
+        "label": "DLF or RERA"
+      },
+      "form": {
+        "value": "Golf Links residences",
+        "url": "https://golflinks.dlf.in/",
+        "label": "DLF or RERA"
+      },
+      "size": null,
+      "status": {
+        "value": "Established community · confirm availability",
+        "url": "https://golflinks.dlf.in/",
+        "label": "DLF or RERA"
+      },
+      "soldOut": false,
+      "booking": null,
+      "history": [],
+      "resale": [],
+      "facts": {
+        "Registration": null,
+        "RERA date": null,
+        "DLF possession": null,
+        "Payment": null,
+        "Amenities": null,
+        "School": null,
+        "Cyber Hub": null,
+        "IGI T3": null,
+        "Airport claim": null
+      },
+      "photos": [],
+      "pitch": {
+        "value": "A Golf Links address with mature surroundings.",
+        "url": "https://golflinks.dlf.in/",
+        "label": "Pitch idea"
+      },
+      "check": {
+        "value": "Confirm apartment size and golf access separately.",
+        "url": "https://golflinks.dlf.in/",
+        "label": "Pitch idea"
+      },
+      "beds": []
+    },
+    {
+      "id": "p37",
+      "name": "The Magnolias",
+      "city": "Gurugram",
+      "source": {
+        "value": "The Magnolias",
+        "url": "https://golflinks.dlf.in/",
+        "label": "DLF or RERA"
+      },
+      "website": "https://golflinks.dlf.in/",
+      "depth": "overview",
+      "location": {
+        "value": "DLF5",
+        "url": "https://golflinks.dlf.in/",
+        "label": "DLF or RERA"
+      },
+      "form": {
+        "value": "Golf Links residences",
+        "url": "https://golflinks.dlf.in/",
+        "label": "DLF or RERA"
+      },
+      "size": null,
+      "status": {
+        "value": "Established community · confirm availability",
+        "url": "https://golflinks.dlf.in/",
+        "label": "DLF or RERA"
+      },
+      "soldOut": false,
+      "booking": null,
+      "history": [],
+      "resale": [],
+      "facts": {
+        "Registration": null,
+        "RERA date": null,
+        "DLF possession": null,
+        "Payment": null,
+        "Amenities": null,
+        "School": null,
+        "Cyber Hub": null,
+        "IGI T3": null,
+        "Airport claim": null
+      },
+      "photos": [],
+      "pitch": {
+        "value": "Established community in the Golf Links setting.",
+        "url": "https://golflinks.dlf.in/",
+        "label": "Pitch idea"
+      },
+      "check": {
+        "value": "Request a unit-specific maintenance and membership breakdown.",
+        "url": "https://golflinks.dlf.in/",
+        "label": "Pitch idea"
+      },
+      "beds": []
+    }
+  ]
+}
