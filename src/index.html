@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>DLF · Sales Copilot</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="data:," />
+  </head>
+  <body>
+    <svg style="display: none" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="mark" viewBox="0 0 36 36">
+        <path
+          fill="currentColor"
+          d="M2 34V13l9-5v26zm12 0V6l9-5v33zm12 0V11l8 5v18z"
+        />
+      </symbol>
+      <symbol id="plus" viewBox="0 0 24 24">
+        <path d="M12 4v16M4 12h16" />
+      </symbol>
+      <symbol id="grid" viewBox="0 0 24 24">
+        <path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z" />
+      </symbol>
+      <symbol id="lock" viewBox="0 0 24 24">
+        <rect x="5" y="10" width="14" height="11" rx="2" />
+        <path d="M8 10V7a4 4 0 0 1 8 0v3" />
+      </symbol>
+      <symbol id="image" viewBox="0 0 24 24">
+        <rect x="3" y="3" width="18" height="18" rx="3" />
+        <circle cx="9" cy="9" r="2" />
+        <path d="m4 18 4-4 3 3 5-6 5 5" />
+      </symbol>
+      <symbol id="menu" viewBox="0 0 24 24">
+        <path d="M3 6h18M3 12h18M3 18h18" />
+      </symbol>
+      <symbol id="send" viewBox="0 0 24 24">
+        <path d="M3 3l18 9-18 9 3-9-3-9zm3 9h15" />
+      </symbol>
+    </svg>
+    <section id="gate">
+      <div class="facade">
+        <span class="brand"
+          ><svg><use href="#mark" /></svg> DLF <i></i> Sales Copilot</span
+        >
+        <div>
+          <h1>Find the right home<br />for your buyer.</h1>
+          <a
+            target="_blank"
+            rel="noopener noreferrer"
+            href="https://theskycourtproject.dlf.in/assets/banner_1.jpg"
+            >The Skycourt, Gurugram · DLF or RERA</a
+          >
+        </div>
+      </div>
+      <form id="login">
+        <small>DLF &nbsp; / &nbsp; RESIDENTIAL SALES</small>
+        <h2>Sales Copilot</h2>
+        <p>
+          Enter your access code to open the project directory and start a buyer
+          conversation.
+        </p>
+        <label for="code">Access code</label
+        ><input
+          id="code"
+          type="password"
+          autocomplete="current-password"
+          placeholder="Enter code"
+          required
+        /><button class="primary">Unlock workspace</button>
+        <div id="error" role="alert"></div>
+        <footer>
+          <svg><use href="#lock" /></svg> Private demo · Independent research
+        </footer>
+      </form>
+    </section>
+    <div hidden id="app">
+      <aside>
+        <div class="brand">
+          <svg><use href="#mark" /></svg> DLF <i></i> Sales Copilot
+        </div>
+        <button class="primary" id="new">
+          <svg><use href="#plus" /></svg>New conversation
+        </button>
+        <button id="directory">
+          <svg><use href="#grid" /></svg>Project directory
+        </button>
+        <small>THIS SESSION</small>
+        <div id="history"></div>
+        <div class="bottom">
+          <button id="help">Sources & coverage</button
+          ><button id="logout">
+            <svg><use href="#lock" /></svg>Lock workspace
+          </button>
+        </div>
+      </aside>
+      <main>
+        <header>
+          <button id="menuBtn" aria-label="Menu">
+            <svg><use href="#menu" /></svg></button
+          ><b id="title">Buyer brief</b
+          ><span class="stamp">Research · 16 Dec 2026</span>
+        </header>
+        <div id="scroll">
+          <div id="start" class="wrap">
+            <div class="banner">
+              <small>DLF RESIDENTIAL</small>
+              <h1>What’s your buyer<br />looking for?</h1>
+              <a
+                target="_blank"
+                rel="noopener noreferrer"
+                href="https://theskycourtproject.dlf.in/assets/banner_1.jpg"
+                >The Skycourt · DLF or RERA</a
+              >
+            </div>
+            <div id="homeInput"></div>
+            <div class="starters">
+              <button>3 BHK near Cyber City under 4 Cr</button
+              ><button>Ready 3 BHK on Golf Course Road, 1.5 Cr max</button
+              ><button>The Skycourt airport drive</button>
+            </div>
+            <div class="line">
+              <b>Featured projects</b
+              ><button id="viewAll">View directory</button>
+            </div>
+            <div id="featured"></div>
+          </div>
+          <div id="messages" class="wrap" aria-live="polite"></div>
+          <section id="library" class="wrap" hidden>
+            <h2>Project directory</h2>
+            <input
+              id="search"
+              type="search"
+              placeholder="Search projects, cities or sectors"
+              aria-label="Search directory"
+            />
+            <div id="filters">
+              <button class="selected">All</button><button>Ready to move</button
+              ><button>Under construction</button><button>Sold out</button
+              ><button>Deep profiles</button>
+            </div>
+            <div id="cards"></div>
+          </section>
+        </div>
+        <div id="dock" class="wrap"></div>
+        <form id="ask">
+          <textarea
+            id="q"
+            rows="2"
+            placeholder="Type a buyer’s brief or paste a screenshot…"
+            aria-label="Buyer message"
+            maxlength="2000"
+          ></textarea>
+          <div class="actions">
+            <input id="file" type="file" hidden accept="image/*" /><button
+              type="button"
+              id="upload"
+            >
+              <svg><use href="#image" /></svg> Add screenshot</button
+            ><span id="notice" role="status"></span
+            ><button class="primary" id="submit" aria-label="Send">
+              <svg><use href="#send" /></svg>
+            </button>
+          </div>
+        </form>
+      </main>
+    </div>
+    <dialog>
+      <div id="dt">
+        <b>Project details</b><button id="close" aria-label="Close">×</button>
+      </div>
+      <div id="details"></div>
+    </dialog>
+    <script src="vendor/tesseract.min.js"></script>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
